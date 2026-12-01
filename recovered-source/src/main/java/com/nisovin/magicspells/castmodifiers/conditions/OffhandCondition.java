@@ -1,0 +1,112 @@
+/*
+ * Decompiled with CFR.
+ * 
+ * Could not load the following classes:
+ *  org.bukkit.Location
+ *  org.bukkit.Material
+ *  org.bukkit.entity.LivingEntity
+ *  org.bukkit.inventory.ItemStack
+ */
+package com.nisovin.magicspells.castmodifiers.conditions;
+
+import com.nisovin.magicspells.castmodifiers.Condition;
+import com.nisovin.magicspells.util.Util;
+import java.util.Objects;
+import org.bukkit.Location;
+import org.bukkit.Material;
+import org.bukkit.entity.LivingEntity;
+import org.bukkit.inventory.ItemStack;
+
+public class OffhandCondition
+extends Condition {
+    private Material[] ids;
+    private short[] datas;
+    private boolean[] checkData;
+    private String[] names;
+    private boolean[] checkName;
+
+    @Override
+    public boolean initialize(String var) {
+        try {
+            String[] vardata = var.split(",");
+            this.ids = new Material[vardata.length];
+            this.datas = new short[vardata.length];
+            this.checkData = new boolean[vardata.length];
+            this.names = new String[vardata.length];
+            this.checkName = new boolean[vardata.length];
+            for (int i = 0; i < vardata.length; ++i) {
+                String[] subvardata;
+                if (vardata[i].contains("|")) {
+                    subvardata = vardata[i].split("\\|");
+                    vardata[i] = subvardata[0];
+                    this.names[i] = Util.colorize(subvardata[1]).replace("__", " ");
+                    if (this.names[i].isEmpty()) {
+                        this.names[i] = null;
+                    }
+                    this.checkName[i] = true;
+                } else {
+                    this.names[i] = null;
+                    this.checkName[i] = false;
+                }
+                if (vardata[i].contains(":")) {
+                    subvardata = vardata[i].split(":");
+                    this.ids[i] = Material.matchMaterial((String)subvardata[0]);
+                    if (subvardata[1].equals("*")) {
+                        this.datas[i] = 0;
+                        this.checkData[i] = false;
+                        continue;
+                    }
+                    this.datas[i] = Short.parseShort(subvardata[1]);
+                    this.checkData[i] = true;
+                    continue;
+                }
+                this.ids[i] = Material.matchMaterial((String)vardata[i]);
+                this.datas[i] = 0;
+                this.checkData[i] = false;
+            }
+            return true;
+        }
+        catch (Exception e) {
+            return false;
+        }
+    }
+
+    @Override
+    public boolean check(LivingEntity livingEntity) {
+        ItemStack item = livingEntity.getEquipment().getItemInOffHand();
+        return this.check(item);
+    }
+
+    @Override
+    public boolean check(LivingEntity livingEntity, LivingEntity target) {
+        return this.check(target);
+    }
+
+    @Override
+    public boolean check(LivingEntity livingEntity, Location location) {
+        return false;
+    }
+
+    private boolean check(ItemStack item) {
+        if (item == null) {
+            return false;
+        }
+        Material type = item.getType();
+        short durability = item.getDurability();
+        String name = null;
+        try {
+            if (item.hasItemMeta() && item.getItemMeta().hasDisplayName()) {
+                name = item.getItemMeta().getDisplayName();
+            }
+        }
+        catch (Exception exception) {
+            // empty catch block
+        }
+        for (int i = 0; i < this.ids.length; ++i) {
+            if (this.ids[i] != type || this.checkData[i] && this.datas[i] != durability || this.checkName[i] && !Objects.equals(this.names[i], name)) continue;
+            return true;
+        }
+        return false;
+    }
+}
+

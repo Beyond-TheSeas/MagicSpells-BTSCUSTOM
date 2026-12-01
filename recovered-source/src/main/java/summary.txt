@@ -1,0 +1,119 @@
+Summary for C:\Users\Frabous\Downloads\TEMP\BTSCUSTOM-MagicSpells-Apliie.jar
+Decompiled with CFR 0.152
+
+
+com.nisovin.magicspells.shaded.org.apache.commons.ml.neuralnet.twod.NeuronSquareMesh2D
+----------------------------
+
+createLinks()
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.org.apache.commons.optim.nonlinear.scalar.gradient.NonLinearConjugateGradientOptimizer
+----------------------------
+
+doOptimize()
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.org.apache.commons.optim.nonlinear.scalar.noderiv.BOBYQAOptimizer
+----------------------------
+
+bobyqb(double[] double[] )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.org.apache.commons.optimization.direct.BOBYQAOptimizer
+----------------------------
+
+bobyqb(double[] double[] )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.org.apache.commons.optimization.general.NonLinearConjugateGradientOptimizer
+----------------------------
+
+doOptimize()
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.effectlib.util.ImageLoadTask
+----------------------------
+
+run()
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.collections.SlidingWindowKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.internal.PlatformImplementations
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.io.FilesKt__UtilsKt
+----------------------------
+
+normalize$FilesKt__UtilsKt(java.util.List<? extends java.io.File> )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.jvm.JvmClassMappingKt
+----------------------------
+
+getJavaObjectType(com.nisovin.magicspells.shaded.kotlin.reflect.KClass<T> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.nisovin.magicspells.shaded.kotlin.random.Random
+----------------------------
+
+nextDouble(double double )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.reflect.TypesJVMKt
+----------------------------
+
+computeJavaType(com.nisovin.magicspells.shaded.kotlin.reflect.KType boolean )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.sequences.SequencesKt__SequencesKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.sequences.SequencesKt___SequencesKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.nisovin.magicspells.shaded.kotlin.text.DelimitedRangesSequence
+----------------------------
+
+calcNext()
+  Unable to fully structure code

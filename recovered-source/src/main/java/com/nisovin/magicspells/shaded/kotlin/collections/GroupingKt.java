@@ -1,0 +1,15 @@
+/*
+ * Decompiled with CFR.
+ */
+package com.nisovin.magicspells.shaded.kotlin.collections;
+
+import com.nisovin.magicspells.shaded.kotlin.Metadata;
+import com.nisovin.magicspells.shaded.kotlin.collections.GroupingKt__GroupingKt;
+
+@Metadata(mv={1, 4, 0}, bv={1, 0, 3}, k=4, xi=1, d1={"com/nisovin/magicspells/shaded/kotlin/collections/GroupingKt__GroupingJVMKt", "com/nisovin/magicspells/shaded/kotlin/collections/GroupingKt__GroupingKt"})
+public final class GroupingKt
+extends GroupingKt__GroupingKt {
+    private GroupingKt() {
+    }
+}
+

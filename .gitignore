@@ -1,0 +1,39 @@
+# Artefacts de compilation
+*.jar
+*.class
+target/
+build/
+.gradle/
+.maven/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Chaîne de build locale, hors plugin
+apache-maven-*/
+PortableGit-*/
+Bukkit/
+CraftBukkit/
+Spigot/
+BuildData/
+work/
+BuildTools.log.txt
+BuildTools.jar
+
+# Journaux et bases locales
+*.log
+hs_err_pid*
+*.db
+*.db-journal
+
+# Identifiants
+.env
+*.env
+credentials.yml
+credentials.yaml
+secrets.yml
+secrets.yaml
